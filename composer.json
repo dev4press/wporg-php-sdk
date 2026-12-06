@@ -1,0 +1,24 @@
+{
+  "name": "dev4press/wporg-php-sdk",
+  "description": "WordPress.org PHP SDK",
+  "version": "1.0.0",
+  "keywords": [
+    "wordpress",
+    "sdk",
+    "php"
+  ],
+  "homepage": "https://wordpress.org",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "guzzlehttp/guzzle": "^7.0 || ^8.0",
+    "composer/ca-bundle": "^1.5",
+    "php": ">=7.4",
+    "ext-json": "*",
+    "ext-curl": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Dev4Press\\WordPress\\SDK\\": "wordpress/"
+    }
+  }
+}
